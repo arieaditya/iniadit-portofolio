@@ -1,0 +1,65 @@
+src/components/ContactEmail.js
+  s_8e5ea682df4060::t_1b17906d28765d 3,13,21-22
+src/components/Skills.js
+  s_8e5ea682df4060::t_1b17906d28765d 1-53
+src/components/HeadingWrap/index.js
+  s_8e5ea682df4060::t_f8a3cd489c4541 122,124
+  s_8e5ea682df4060::t_1b17906d28765d 8-10,14,23-45,50,64,74,88,97,111,126-135
+src/components/footer/Footer.js
+  s_8e5ea682df4060::t_1b17906d28765d 9,11,97-98,103,134-141,146,154,162
+package.json
+  s_8e5ea682df4060::t_19f22e59a4455d 11,22
+gatsby-config.js
+  s_8e5ea682df4060::t_f8a3cd489c4541 9-10
+  s_8e5ea682df4060::t_1b17906d28765d 11,42,57-58,60-61
+src/components/Section.js
+  s_8e5ea682df4060::t_1b17906d28765d 1-24
+src/data/profile.js
+  s_8e5ea682df4060::t_1b17906d28765d 1-71
+src/pages/index.js
+  s_8e5ea682df4060::t_1b17906d28765d 3-7,13-16,19,21-24,26-28,32,34,36-38,40-41,45-46,50-103,105,107-135,137-143
+static/robots.txt
+  s_8e5ea682df4060::t_1b17906d28765d 1-4
+src/styles/styles.js
+  s_8e5ea682df4060::t_1b17906d28765d 56
+  s_8e5ea682df4060::t_8d1fc81dd7436c 43
+src/components/layout.js
+  s_8e5ea682df4060::t_1b17906d28765d 1,4
+src/html.js
+  s_8e5ea682df4060::t_1b17906d28765d 6
+src/components/Heading.js
+  s_8e5ea682df4060::t_1b17906d28765d 4,6
+src/components/Experience.js
+  s_8e5ea682df4060::t_1b17906d28765d 1-74
+src/index.css
+  s_8e5ea682df4060::t_1b17906d28765d 1-3,7,13-16,18-23
+src/components/Mentoring.js
+  s_8e5ea682df4060::t_1b17906d28765d 1-39
+src/components/FullProjectRow/FullProjectRow.js
+  s_8e5ea682df4060::t_1b17906d28765d 27,67,79,93-94,126-128,136-137,140-141
+  s_8e5ea682df4060::t_d3d966deae848f 13
+src/components/HeadingWrap/styles.js
+  s_8e5ea682df4060::t_1b17906d28765d 59,66,74,82,89-137
+src/components/container/Container.js
+  s_8e5ea682df4060::t_1b17906d28765d 5
+package-lock.json
+  s_8e5ea682df4060::t_3bb105d2cdf7ab 12,23,34-36,2204-2212,4776-4784,5454-5459,11015-11034,17570-17594
+yarn.lock
+  s_8e5ea682df4060::t_8fe8dee07c28e9 1120-1124,2051-2055,2088-2094,2606-2610,5334-5338,5585-5594,8381,8532,8564,9240-9249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "902762a1b3c4c19d1f79bee4d82c88d26bf3e695",
+  "prompts": {},
+  "sessions": {
+    "s_8e5ea682df4060": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e2283b1-7f3b-4e12-934a-5a464fc546fb",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "arieaditya <arieadityan@gmail.com>"
+    }
+  }
+}
