@@ -40,7 +40,7 @@ export const Float = keyframes`
 
 export const HeadingMain = styled.h1`
     font-weight: 700;
-    font-size: 7vw;
+    font-size: 5.8vw;
     line-height: 129.69%;
     letter-spacing: 0.03em;
     margin-bottom: 0;
@@ -53,26 +53,13 @@ export const HeadingMain = styled.h1`
     }
 
     .blue {
-        color: #b4e0e8;
+        color: #1f7a8c;
     }
 
     > span {
         display: block;
-        transform: translateY(30px);
-        opacity: 0;
-        animation: ${Float} 1s 0.2s forwards;
     }
 
-    > span:nth-child(1) {
-        animation-delay: 0s;
-    }
-
-    > span:nth-child(2) {
-        animation-delay: 0.2s;
-    }
-    > span:nth-child(3) {
-        animation-delay: 0.4s;
-    }
 `;
 
 export const HeadingSec = styled(HeadingMain)`

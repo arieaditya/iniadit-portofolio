@@ -8,6 +8,7 @@
     "node": ">=24.21.0 <25"
   },
   "dependencies": {
+    "@fontsource-variable/mulish": "^6.0.1",
     "babel-plugin-styled-components": "^2.1.4",
     "dotenv": "^16.4.5",
     "gatsby": "^5.13.7",
@@ -17,15 +18,14 @@
     "gatsby-plugin-image": "^3.13.1",
     "gatsby-plugin-manifest": "^5.13.1",
     "gatsby-plugin-offline": "^6.13.2",
-    "gatsby-plugin-react-helmet": "^6.13.1",
     "gatsby-plugin-sharp": "^5.13.1",
+    "gatsby-plugin-sitemap": "^6.16.1",
     "gatsby-plugin-styled-components": "^6.13.1",
     "gatsby-source-filesystem": "^5.13.1",
     "gatsby-transformer-sharp": "^5.13.1",
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-helmet": "^6.1.0",
     "styled-components": "^6.1.12"
   },
   "devDependencies": {

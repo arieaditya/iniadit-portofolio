@@ -56,13 +56,14 @@ export const Social = styled.div`
 
     .insta,
     .twitter,
+    .linkedin,
     .git {
         path {
             transition-duration: 0.5s;
         }
     }
 
-    :hover {
+    &:hover {
         .insta {
             path {
                 fill: #dc297b;
@@ -70,7 +71,7 @@ export const Social = styled.div`
         }
     }
 
-    :hover {
+    &:hover {
         .twitter {
             path {
                 fill: #00acee;
@@ -78,11 +79,60 @@ export const Social = styled.div`
         }
     }
 
-    :hover {
+    &:hover {
         .git {
             path {
                 fill: black;
             }
         }
+    }
+
+    &:hover {
+        .linkedin {
+            path {
+                fill: #0a66c2;
+            }
+        }
+    }
+`;
+
+export const Intro = styled.p`
+    max-width: 560px;
+    margin: 20px 0 0 0;
+    color: #4a4a4a;
+    font-size: 18px;
+    line-height: 1.7;
+
+    @media (min-width: ${breakpoints.mobileMax}) {
+        margin-left: 50px;
+    }
+`;
+
+export const Actions = styled.div`
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+
+    @media (min-width: ${breakpoints.mobileMax}) {
+        margin-left: 50px;
+    }
+`;
+
+export const Button = styled.a`
+    && {
+        padding: 14px 26px;
+        border: 2px solid black;
+        border-radius: 4px;
+        font-weight: 700;
+        background-color: ${(props) => (props.$outline ? 'white' : 'black')};
+        color: ${(props) => (props.$outline ? 'black' : 'white')};
+        transition: 0.2s;
+    }
+
+    &&:hover {
+        border-color: #1f7a8c;
+        background-color: #1f7a8c;
+        color: white;
     }
 `;

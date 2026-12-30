@@ -1,5 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
+import { links } from '../data/profile';
 
 const Email = styled.div`
     color: black;
@@ -9,7 +10,7 @@ const Email = styled.div`
     display: inline-block;
     transition: border-bottom 0.2s;
 
-    :hover {
+    &:hover {
         border-bottom: 2px solid transparent;
     }
 `;
@@ -17,8 +18,8 @@ const Email = styled.div`
 function ContactEmail() {
     return (
         <>
-            <a href='mailto: arieadityan@gmail.com'>
-                <Email>arieadityan@gmail.com</Email>
+            <a href={`mailto:${links.email}`}>
+                <Email>{links.email}</Email>
             </a>
         </>
     );

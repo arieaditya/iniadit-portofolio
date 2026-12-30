@@ -1,7 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
 import { breakpoints } from '../Media';
-import Heading from '../Heading';
 import Paragraph from '../Paragraph';
 import { StaticImage } from 'gatsby-plugin-image';
 // import Sungnikah from '../../images/sungnikah-presentation.jpg';
@@ -11,13 +10,12 @@ const ProjectContainer = styled.div`
     width: 100%;
     margin-bottom: 0px;
     flex-wrap: wrap;
-    margin-top: 0px;
+    margin-top: 32px;
     height: auto;
     @media (min-width: ${breakpoints.mobileMax}) {
         flex-wrap: nowrap;
         margin-bottom: 70px;
         margin-top: 40px;
-        height: 700px;
     }
 `;
 
@@ -26,7 +24,7 @@ const ProjectLink = styled(Paragraph)`
     font-size: 14px;
     line-height: 163.19%;
     display: inline;
-    color: gray;
+    color: #595959;
     letter-spacing: 0.03em;
     text-transform: uppercase;
     border-bottom: 2px solid transparent;
@@ -36,10 +34,6 @@ const ProjectLink = styled(Paragraph)`
         width: 119px;
         display: block;
         margin: auto;
-    }
-
-    :hover {
-        /* border-bottom: 2px solid black; */
     }
 
     span {
@@ -70,7 +64,7 @@ const Project = styled.div`
     margin-bottom: 90px;
     transition-duration: 0.3s;
 
-    :hover {
+    &:hover {
         ${ProjectImage} {
             .gatsby-image-wrapper {
                 transform: scale(1.03);
@@ -82,7 +76,7 @@ const Project = styled.div`
         }
     }
 
-    :nth-child(1) {
+    &:nth-child(1) {
         margin-right: 0;
 
         @media (min-width: ${breakpoints.mobileMax}) {
@@ -96,7 +90,8 @@ const Project = styled.div`
     }
 `;
 
-const SubHeading = styled(Heading)`
+const SubHeading = styled.h3`
+    letter-spacing: 0.03em;
     font-size: 30px;
     margin-bottom: 0;
     margin-top: 30px;
@@ -128,9 +123,9 @@ function FullProjectRow() {
                         src="../../images/sungnikah-presentation.jpg"
                         alt="Sungnikah project screenshot"
                         placeholder="blurred"
-                        layout="constrained"
-                        width={800}
-                        height={520}
+                        layout="fullWidth"
+                        breakpoints={[480, 750, 1080, 1440, 2400]}
+                        sizes="(min-width: 1200px) 1200px, (min-width: 959px) 940px, 100vw"
                         style={{
                             transition: 'transform 0.3s',
                         }}
@@ -138,12 +133,12 @@ function FullProjectRow() {
                 </ProjectImage>
                 <SubHeading>Sungnikah</SubHeading>
                 <ProjectParagraph>
-                    My current work in progress, a digital custom wedding invitation that helps
-                    couples spread their invitation through the web.
+                    A digital wedding invitation platform I build with Gatsby,
+                    Next.js, and Tailwind CSS, powering 200+ couples' sites.
                 </ProjectParagraph>
                 
-                <a href="https://sungnikah.com" target="_blank" rel="noreferrer">
-                    <ProjectLink >View Project <span>&#8250;</span></ProjectLink>
+                <a href="https://www.sungnikah.com/" target="_blank" rel="noreferrer">
+                    <ProjectLink>View Project <span>&#8250;</span></ProjectLink>
                 </a>
                 
             </Project>

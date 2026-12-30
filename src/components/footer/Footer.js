@@ -6,8 +6,9 @@ import Paragraph from '../Paragraph';
 import Logo from '../Logo';
 import { breakpoints } from '../Media';
 import ContactEmail from '../ContactEmail';
+import { links } from '../../data/profile';
 
-const FooterCont = styled.div`
+const FooterCont = styled.footer`
     width: 100%;
     height: 100%;
     background-color: #fcfcfc;
@@ -93,12 +94,13 @@ const Container = styled.div`
 
 const Social = styled.div`
     a {
-        margin: 0 0 0 30px;
+        display: inline-block;
+        margin: 20px 30px 0 0;
         border-bottom: 2px solid transparent;
         transition: 0.3s;
         padding-bottom: 3px;
 
-        :hover {
+        &:hover {
             border-bottom: 2px solid black;
         }
     }
@@ -130,10 +132,18 @@ function Footer(props) {
                     </Link>
                     <Social>
                         <a
+                            title='LinkedIn - Arie Aditya Nugraha'
+                            target='_blank'
+                            rel='noreferrer'
+                            href={links.linkedin}
+                        >
+                            linkedin
+                        </a>
+                        <a
                             title='Github Repository'
                             target='_blank'
                             rel='noreferrer'
-                            href='https://github.com/arieaditya'
+                            href={links.github}
                         >
                             github
                         </a>
@@ -141,7 +151,7 @@ function Footer(props) {
                             title='Instagram - Arie Aditya'
                             target='_blank'
                             rel='noreferrer'
-                            href='https://www.instagram.com/adit739/'
+                            href={links.instagram}
                         >
                             instagram
                         </a>
@@ -149,7 +159,7 @@ function Footer(props) {
                             title='Twitter - arie739'
                             target='_blank'
                             rel='noreferrer'
-                            href='https://twitter.com/arie739'
+                            href={links.twitter}
                         >
                             twitter
                         </a>
