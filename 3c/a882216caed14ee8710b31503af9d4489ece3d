@@ -1,0 +1,19 @@
+src/components/FullProjectRow/FullProjectRow.js
+  s_8e5ea682df4060::t_d6eb602ed26d1c 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ca882216caed14ee8710b31503af9d4489ece3d",
+  "prompts": {},
+  "sessions": {
+    "s_8e5ea682df4060": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e2283b1-7f3b-4e12-934a-5a464fc546fb",
+        "model": "unknown"
+      },
+      "human_author": "arieaditya <arieadityan@gmail.com>"
+    }
+  }
+}
