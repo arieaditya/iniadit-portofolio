@@ -121,7 +121,7 @@ function FullProjectRow() {
                 <ProjectImage>
                     <StaticImage
                         src="../../images/sungnikah-presentation.jpg"
-                        alt="Sungnikah project screenshot"
+                        alt="Sungnikah homepage, template catalog, and two mobile wedding invitations"
                         placeholder="blurred"
                         layout="fullWidth"
                         breakpoints={[480, 750, 1080, 1440, 2400]}
