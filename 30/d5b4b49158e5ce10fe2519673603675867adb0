@@ -1,0 +1,53 @@
+src/components/chat/useChat.js
+  s_8e5ea682df4060::t_8538401f64d7e8 1-109
+rag/preview.mjs
+  s_8e5ea682df4060::t_8538401f64d7e8 1-66
+rag/chunks.mjs
+  s_8e5ea682df4060::t_b139295b2167b8 35
+package.json
+  s_8e5ea682df4060::t_8538401f64d7e8 48
+  s_8e5ea682df4060::t_72ec778145762f 29-30
+netlify/functions/chat.mjs
+  s_8e5ea682df4060::t_b139295b2167b8 37,40,43-45
+src/components/chat/styles.js
+  s_8e5ea682df4060::t_8538401f64d7e8 2-173,175-176,178-245
+  s_8e5ea682df4060::t_d484c60137d194 1,174,177
+src/components/chat/ChatLauncher.js
+  s_8e5ea682df4060::t_8538401f64d7e8 1-107
+knowledge/profile.md
+  s_8e5ea682df4060::t_8538401f64d7e8 3
+rag/chat.test.mjs
+  s_8e5ea682df4060::t_b139295b2167b8 4-9,11,81-104
+  s_8e5ea682df4060::t_9f5387958f227c 105
+src/pages/index.js
+  s_8e5ea682df4060::t_8538401f64d7e8 19,73,102
+rag/chat.mjs
+  s_8e5ea682df4060::t_b139295b2167b8 10-11,59-62,64-68,70
+src/components/chat/index.js
+  s_8e5ea682df4060::t_8538401f64d7e8 1
+src/components/chat/ChatPanel.js
+  s_8e5ea682df4060::t_8538401f64d7e8 1-16,18-167,174,177-243
+  s_8e5ea682df4060::t_f8e8d013629beb 17,168-173,175-176
+rag/index.json
+  s_8e5ea682df4060::t_b139295b2167b8 1
+package-lock.json
+  s_8e5ea682df4060::t_63a072c2f68857 30-31,18649-18657
+src/components/footer/Footer.js
+  s_8e5ea682df4060::t_2196d40280e864 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "30d5b4b49158e5ce10fe2519673603675867adb0",
+  "prompts": {},
+  "sessions": {
+    "s_8e5ea682df4060": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e2283b1-7f3b-4e12-934a-5a464fc546fb",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "arieaditya <arieadityan@gmail.com>"
+    }
+  }
+}
