@@ -1,0 +1,31 @@
+package.json
+  s_8e5ea682df4060::t_b4f941a8e97cec 47-49
+rag/gemini.mjs
+  s_8e5ea682df4060::t_b4f941a8e97cec 2,13-31,33-35,37-55,61-64,66-72,76-88,90-94
+rag/prompt.mjs
+  s_8e5ea682df4060::t_b4f941a8e97cec 1-20
+rag/chat.mjs
+  s_8e5ea682df4060::t_b4f941a8e97cec 1-92
+rag/chat.test.mjs
+  s_8e5ea682df4060::t_b4f941a8e97cec 1-176
+netlify/functions/chat.mjs
+  s_8e5ea682df4060::t_b4f941a8e97cec 1-93
+rag/ask.mjs
+  s_8e5ea682df4060::t_b4f941a8e97cec 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25897c8c33307437871e682fc98f2e92f5cdd8b8",
+  "prompts": {},
+  "sessions": {
+    "s_8e5ea682df4060": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e2283b1-7f3b-4e12-934a-5a464fc546fb",
+        "model": "unknown"
+      },
+      "human_author": "arieaditya <arieadityan@gmail.com>"
+    }
+  }
+}
