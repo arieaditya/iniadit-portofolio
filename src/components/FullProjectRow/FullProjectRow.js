@@ -133,8 +133,10 @@ function FullProjectRow() {
                 </ProjectImage>
                 <SubHeading>Sungnikah</SubHeading>
                 <ProjectParagraph>
-                    A digital wedding invitation platform I build with Gatsby,
-                    Next.js, and Tailwind CSS, powering 200+ couples' sites.
+                    A digital wedding invitation platform I co-founded and help
+                    engineer, with customizable templates, RSVP, photo galleries,
+                    and digital gift envelopes. Built with Gatsby, Next.js, and
+                    Tailwind CSS.
                 </ProjectParagraph>
                 
                 <a href="https://www.sungnikah.com/" target="_blank" rel="noreferrer">
