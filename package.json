@@ -42,7 +42,9 @@
     "start": "npm run develop",
     "serve": "gatsby serve",
     "clean": "gatsby clean",
-    "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
+    "build-rag": "node --env-file=.env rag/build.mjs",
+    "test-rag": "node --env-file=.env --test rag/search.test.mjs",
+    "test": "npm run test-rag"
   },
   "repository": {
     "type": "git",

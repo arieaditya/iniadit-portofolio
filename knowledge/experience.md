@@ -18,9 +18,12 @@ Senior Software Engineer, June 2022 to present, Jakarta.
 - Built Odoo (Python) modules for marketplace and warehouse integration, tax invoices, and approval workflows.
 - Cut the slowest CI test group from about 10 to under 6 minutes.
 
-## Hypefast: frontend and team leadership
+## Team leadership at Hypefast
 
-- Led the D2C development team and the SaaS frontend team, and mentored junior developers.
+Adit has led two teams at Hypefast: the D2C development team and the SaaS frontend team. Adit also mentored junior developers.
+
+## Hypefast: frontend work
+
 - Shipped the Melaka Omnichannel Dashboard with 10+ features.
 - Delivered 2 PWAs (POS and Dashboard) on Google Play, with 500+ downloads within 3 months.
 - Rebuilt a Shopify storefront as a PWA, reducing average load time by 35%, and launched D2C sites for 3 brands.
