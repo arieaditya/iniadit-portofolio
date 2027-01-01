@@ -6,8 +6,9 @@ const config = require('gatsby-plugin-config');
 
 module.exports = {
   siteMetadata: {
-    title: `Arie Aditya Nugraha - Software Engineer`,
-    description: `Portfolio of Arie Aditya Nugraha - Software Engineer`,
+    title: `Arie Aditya Nugraha - Senior Full-Stack Engineer`,
+    description: `Senior full-stack engineer in Jakarta with 8+ years building for the web: React, Next.js, and TypeScript on the frontend, Go and Python on the backend.`,
+    siteUrl: `https://iniadit.netlify.app`,
     author: `@adit739`
   },
   plugins: [
@@ -38,7 +39,7 @@ module.exports = {
         },
       },
     },
-    `gatsby-plugin-react-helmet`,
+    `gatsby-plugin-sitemap`,
     `gatsby-plugin-image`,
     {
       resolve: `gatsby-source-filesystem`,
@@ -53,11 +54,11 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `gatsby-starter-default`,
-        short_name: `starter`,
+        name: `Arie Aditya Nugraha`,
+        short_name: `Adit`,
         start_url: `/`,
-        background_color: `#663399`,
-        theme_color: `#663399`,
+        background_color: `#ffffff`,
+        theme_color: `#ffffff`,
         display: `minimal-ui`,
         icon: `src/images/Icon.png`, // This path is relative to the root of the site.
       },

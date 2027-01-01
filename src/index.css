@@ -1,17 +1,24 @@
-@import url('https://fonts.googleapis.com/css?family=Muli:400,700,800,900&display=swap');
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     box-sizing: border-box;
-    font-family: 'Muli', sans-serif;
+    font-family: 'Mulish Variable', sans-serif;
     text-decoration: none;
     padding: 0;
     margin: 0;
 }
 
-.long {
-    transform: translateY(5px);
-}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-h1 {
-    font-weight: 700;
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
 }
