@@ -1,6 +1,6 @@
 ---
 title: About Adit
-url: /
+url: /#about
 ---
 
 ## Who Adit is

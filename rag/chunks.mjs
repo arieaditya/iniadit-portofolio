@@ -32,6 +32,7 @@ export function parseDocument(source, file) {
     return {
       id: `${file.replace(/\.md$/, "")}#${heading.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
       title: `${meta.title} - ${heading}`,
+      page: meta.title,
       url: meta.url,
       text,
     };

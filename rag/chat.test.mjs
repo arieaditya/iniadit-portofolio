@@ -1,8 +1,14 @@
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, mock, test } from "node:test";
 import chat from "../netlify/functions/chat.mjs";
-import { parseMessages, searchQueries, toContents } from "./chat.mjs";
+import {
+  parseMessages,
+  searchQueries,
+  toContents,
+  toSources,
+} from "./chat.mjs";
 import { DIMENSIONS } from "./gemini.mjs";
+import { CONTACT_EMAIL } from "./prompt.mjs";
 import index from "./index.json" with { type: "json" };
 
 const ask = (content) => [{ role: "user", content }];
@@ -70,6 +76,31 @@ test("streams the answer, then the sources", async () => {
   assert.equal(events.map(({ text = "" }) => text).join(""), "Halo dunia é");
   assert.ok(events.at(-1).sources.length >= 1);
   assert.deepEqual(Object.keys(events.at(-1).sources[0]), ["title", "url"]);
+});
+
+test("answers that point to email have no sources", async () => {
+  generate = () => new Response(inPieces(sse(`Email ${CONTACT_EMAIL}.`), 9));
+  const events = await readEvents(await send({ messages: ask("Salary?") }));
+  assert.deepEqual(events.at(-1), { sources: [] });
+});
+
+test("sources are unique pages that closely match the question", () => {
+  const hit = (page, url, score) => ({ page, url, score });
+  assert.deepEqual(
+    toSources([
+      hit("Skills", "/#skills", 0.8),
+      hit("FAQ", "mailto:a@b.test", 0.79),
+      hit("Skills", "/#skills", 0.78),
+      hit("About", "/#about", 0.76),
+      hit("Experience", "/#experience", 0.7),
+    ]),
+    [
+      { title: "Skills", url: "/#skills" },
+      { title: "About", url: "/#about" },
+    ],
+  );
+  assert.deepEqual(toSources([hit("Skills", "/#skills", 0.64)]), []);
+  assert.deepEqual(toSources([]), []);
 });
 
 test("the API key goes in a header and never in the URL", async () => {

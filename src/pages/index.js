@@ -16,6 +16,7 @@ import Skills from '../components/Skills';
 import Mentoring from '../components/Mentoring';
 import FullProjectRow from '../components/FullProjectRow';
 import Footer from '../components/footer';
+import Chat from '../components/chat';
 import shareImage from '../images/LandingImage.jpg';
 
 const HeroImage = styled.div`
@@ -69,7 +70,7 @@ function Page() {
                         objectPosition='right center'
                     />
                 </HeroImage>
-                <About>
+                <About id='about'>
                     <Paragraph>
                         I've spent 8+ years building for the web, mostly on the
                         frontend, with a focus on performance, design systems,
@@ -98,6 +99,7 @@ function Page() {
                 </Section>
             </Layout>
             <Footer />
+            <Chat />
         </>
     );
 }

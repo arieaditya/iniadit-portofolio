@@ -34,14 +34,15 @@ const logError = (error) => console.error("chat failed:", error.message);
 
 async function* toLines({ text, sources }) {
   const line = (event) => `${JSON.stringify(event)}\n`;
-  let hasText = false;
+  let reply = "";
   try {
     for await (const part of text) {
-      hasText = true;
+      reply += part;
       yield line({ text: part });
     }
-    if (!hasText) throw new Error("empty answer");
-    yield line({ sources });
+    if (!reply) throw new Error("empty answer");
+    // Answers that send the visitor to email did not come from these pages.
+    yield line({ sources: reply.includes(CONTACT_EMAIL) ? [] : sources });
   } catch (error) {
     logError(error);
     yield line({ error: messageFor(error) });

@@ -12,7 +12,8 @@ const FooterCont = styled.footer`
     width: 100%;
     height: 100%;
     background-color: #fcfcfc;
-    padding: 40px 0 0 0;
+    /* Keeps the links clear of the floating chat button. */
+    padding: 40px 0 70px 0;
     margin: 50px 0 0 0;
 
     a {

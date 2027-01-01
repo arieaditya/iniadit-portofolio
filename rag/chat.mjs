@@ -7,6 +7,8 @@ export const MAX_MESSAGE_CHARS = 2000;
 const MAX_HISTORY = 12;
 const MAX_HITS = 5;
 const MAX_SOURCES = 3;
+// Greetings score up to 0.65 against some sections without being about them.
+const MIN_SOURCE_SCORE = 0.66;
 const SOURCE_SCORE_GAP = 0.05;
 
 // The context markers are removed so a visitor cannot fake a context block.
@@ -54,15 +56,18 @@ async function findContext(messages, apiKey) {
     .slice(0, MAX_HITS);
 }
 
-function toSources(hits) {
-  const close = hits.filter(
-    ({ score }) => score >= hits[0].score - SOURCE_SCORE_GAP,
+export function toSources(hits) {
+  const minScore = Math.max(
+    MIN_SOURCE_SCORE,
+    hits[0]?.score - SOURCE_SCORE_GAP,
   );
-  const byUrl = new Map(close.toReversed().map((hit) => [hit.url, hit]));
-  return [...byUrl.values()]
-    .sort((a, b) => b.score - a.score)
+  const pages = new Map();
+  for (const { page, url, score } of hits) {
+    if (score >= minScore && !url.startsWith("mailto:")) pages.set(url, page);
+  }
+  return [...pages]
     .slice(0, MAX_SOURCES)
-    .map(({ title, url }) => ({ title, url }));
+    .map(([url, title]) => ({ title, url }));
 }
 
 export function toContents(messages, hits) {
