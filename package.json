@@ -44,7 +44,9 @@
     "clean": "gatsby clean",
     "build-rag": "node --env-file=.env rag/build.mjs",
     "test-rag": "node --env-file=.env --test rag/search.test.mjs",
-    "test": "npm run test-rag"
+    "test-chat": "node --test rag/chat.test.mjs",
+    "ask": "node --env-file=.env rag/ask.mjs",
+    "test": "npm run test-chat && npm run test-rag"
   },
   "repository": {
     "type": "git",
